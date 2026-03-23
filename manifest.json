@@ -1,0 +1,22 @@
+{
+  "name": "KingBidz",
+  "short_name": "KingBidz",
+  "description": "Live auctions at your fingertips",
+  "start_url": "https://kingbidz.hibid.com/",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#f5c400",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://i.imgur.com/PTiotUB.jpeg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "https://i.imgur.com/PTiotUB.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
